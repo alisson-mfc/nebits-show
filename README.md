@@ -11,7 +11,3 @@ Este projeto é uma vitrine animada desenvolvida para apresentar as iniciativas,
 - HTML5
 - CSS3 (Animações, Grid, Flexbox)
 - JavaScript
-
-## Como visualizar
-
-Acesse a versão online em: [Link do GitHub Pages será inserido aqui]
